@@ -1,0 +1,15 @@
+﻿Q: What is the capital of India?
+A: New Delhi is the capital of India.
+
+Q: Who developed Python programming language?
+A: Python was created by Guido van Rossum in 1991.
+
+Q: What does HTML stand for?
+A: HyperText Markup Language.
+
+Q: Who is known as the father of Artificial Intelligence?
+A: John McCarthy is considered the father of AI.
+
+Q: What is machine learning?
+A: Machine learning is a subset of AI that enables systems to learn and improve from experience without being explicitly programmed.
+
